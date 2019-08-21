@@ -1,9 +1,12 @@
-Bienvenido. 
+Guardián Web es una aplicación desarrollada en PHP, MySQL y Bootstrap, que realiza un básico seguimiento de visitas a tu sitio Web.
+Esta aplicación es de código abierto (Open Source) y esta disponible en GitHub, para seguir desarrollandola y contar con las colaboraciones de otros desarrolladores que quieran contribuir en este proyecto.
 
-Proteger sitios Web.
-- Frontend - PHP POO
-- Bases de datos en MySQL
-- Backend - Bootstrap
+<ul>
+<li>Bootstrap como interface de diseño para el panel de control.</li>
+<li>Crear y administrar registros de visitas y rastreos de Internet.</li>
+<li>Detectar y detener ataques a tu sitio Web.</li>
+<li>El sistema enviara alertas de anomalías al administrador.</li>
+</ul>
 
-Cualquier administrador de un sitio Web, introduciendo 2 lineas de código en su index, ya podrá acceder a su panel de control donde visualizar registros y administrar las incidencias que se detectase.
+Tendrás que disponer de un "servidor Web" (hosting) o "servidor local", que soporte y tenga activo PHP, disponer de bases de datos MySQL, y acceso al CPanel de tu servidor para las configuraciones e instalación.
 
